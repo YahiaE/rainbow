@@ -1,2 +1,2 @@
-Red is the first color
+Green is the first color
 Blue is the fifth color
