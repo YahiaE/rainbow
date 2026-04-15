@@ -1,2 +1,2 @@
-Green is the first color
+Ruby Red
 Blue is the fifth color
